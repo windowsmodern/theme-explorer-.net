@@ -65,7 +65,7 @@ A tool for exploring visual styles (themes) on Windows, as provided by UXTHEME.D
 Based on the original C implementation by Martin Mitas (mity/theme-explorer).
 C# port: .NET Framework 4.0 / C# 6, AnyCPU.
 
-Released under the MIT License.</value>
+Released under the MIT + NO CLAUDE License (MITNC-1.0).</value>
   </data>
   <data name="LabelClass" xml:space="preserve">
     <value>Class:</value>

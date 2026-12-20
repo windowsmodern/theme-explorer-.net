@@ -189,4 +189,6 @@ English comment, run `tools/Update-BilingualDocs.ps1`; it fails if a translation
 
 ## License
 
-MIT — see [LICENSE.md](LICENSE.md). Original Theme Explorer © 2012 Martin Mitas.
+The project is released under the [MIT + NO CLAUDE License (MITNC-1.0)](LICENSE.md).
+Original Theme Explorer © 2012 Martin Mitas; the upstream MIT notice is retained in
+[THIRD-PARTY-NOTICES.md](THIRD-PARTY-NOTICES.md).

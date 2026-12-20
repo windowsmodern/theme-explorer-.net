@@ -177,4 +177,4 @@ build.ps1                        命令行编译 + 两套自检
 
 ## 许可证
 
-MIT，详见 [LICENSE.md](LICENSE.md)。原版 Theme Explorer 版权归 Martin Mitas（2012）所有。
+本项目以 [MIT + NO CLAUDE 许可证（MITNC-1.0）](LICENSE.md) 发布。原版 Theme Explorer 版权归 Martin Mitas（2012）所有；上游 MIT 声明保留在 [THIRD-PARTY-NOTICES.md](THIRD-PARTY-NOTICES.md)。

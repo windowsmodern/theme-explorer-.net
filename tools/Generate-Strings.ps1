@@ -35,7 +35,7 @@ $strings = @(
     @{ Name = 'MenuEditCopyAll';        En = 'Copy all';                                         Zh = '复制全部' }
     @{ Name = 'CopyEmpty';              En = 'No property values to copy.';                      Zh = '没有可复制的属性值。' }
     @{ Name = 'AboutTitle';             En = 'About Theme Explorer';                             Zh = '关于主题浏览器' }
-    @{ Name = 'AboutText';              En = "Theme Explorer 1.0`n`nA tool for exploring visual styles (themes) on Windows, as provided by UXTHEME.DLL.`n`nBased on the original C implementation by Martin Mitas (mity/theme-explorer).`nC# port: .NET Framework 4.0 / C# 6, AnyCPU.`n`nReleased under the MIT License."; Zh = "主题浏览器 1.0`n`n用于浏览和检查 Windows 视觉样式（主题）的工具，数据来自 UXTHEME.DLL。`n`n基于 Martin Mitas 的原始 C 实现（mity/theme-explorer）。`nC# 移植版本：.NET Framework 4.0 / C# 6，AnyCPU。`n`n遵循 MIT 许可证发布。" }
+    @{ Name = 'AboutText';              En = "Theme Explorer 1.0`n`nA tool for exploring visual styles (themes) on Windows, as provided by UXTHEME.DLL.`n`nBased on the original C implementation by Martin Mitas (mity/theme-explorer).`nC# port: .NET Framework 4.0 / C# 6, AnyCPU.`n`nReleased under the MIT + NO CLAUDE License (MITNC-1.0)."; Zh = "主题浏览器 1.0`n`n用于浏览和检查 Windows 视觉样式（主题）的工具，数据来自 UXTHEME.DLL。`n`n基于 Martin Mitas 的原始 C 实现（mity/theme-explorer）。`nC# 移植版本：.NET Framework 4.0 / C# 6，AnyCPU。`n`n遵循 MIT + NO CLAUDE 许可证（MITNC-1.0）发布。" }
     @{ Name = 'LabelClass';             En = 'Class:';                                           Zh = '类：' }
     @{ Name = 'LabelPart';              En = 'Part:';                                            Zh = '部件：' }
     @{ Name = 'LabelState';             En = 'State:';                                           Zh = '状态：' }

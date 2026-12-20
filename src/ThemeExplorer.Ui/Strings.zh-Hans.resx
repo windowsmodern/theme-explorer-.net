@@ -65,7 +65,7 @@
 基于 Martin Mitas 的原始 C 实现（mity/theme-explorer）。
 C# 移植版本：.NET Framework 4.0 / C# 6，AnyCPU。
 
-遵循 MIT 许可证发布。</value>
+遵循 MIT + NO CLAUDE 许可证（MITNC-1.0）发布。</value>
   </data>
   <data name="LabelClass" xml:space="preserve">
     <value>类：</value>
